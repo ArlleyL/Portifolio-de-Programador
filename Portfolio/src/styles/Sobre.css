@@ -1,0 +1,29 @@
+.container-sobre{
+    margin:25px;
+    margin-top: 50px;
+}
+.blocks{
+    margin-top: 50px;
+    margin-left:80px;
+    line-height: 20px;
+    font-size: 20px;
+}
+.title-blocks{
+    color:#EA09FF;
+}
+@media (max-width:876px){
+    .blocks{
+        font-size: medium;
+    }
+}
+@media(max-width:732px){
+    .blocks{
+        margin-left: 40px;
+    }
+}
+@media(max-width:688px){
+    .blocks{
+        margin-left: 0px;
+        font-size: 11px;
+    }
+}

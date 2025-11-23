@@ -1,0 +1,23 @@
+.container-projetos{
+    margin: 30px auto;
+}
+
+.projetos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:10px;
+    margin-top: -50px;
+    margin-bottom: -50px;
+}
+@media (max-width:1300px){
+    .projetos{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width:870px){
+    .projetos{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
