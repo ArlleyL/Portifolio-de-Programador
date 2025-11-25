@@ -8,14 +8,20 @@
     margin: 80px auto;
     border-radius: 10px;
     max-width: 399px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 .img-projeto{
     width: 400px;
     border-radius: 10px;
+    border: 4px solid #790D75;
 }
 .content-projeto{
     text-align: center;
-    line-height: 20px;
+    line-height: 25px;
     margin-top: 10px;
 }
 .tec{
@@ -27,17 +33,19 @@
     font-size: 11px;
 }
 .desc{
-    
+    font-size: smaller;
 }
-button{
+.link-projeto{
     padding:10px;
     margin:10px;
     border: none;
     border-radius: 5px;
     background-color: rgb(90, 90, 246);
     color:white;
+    margin-bottom: 20px;
+    text-decoration: none;
 }
-button:hover{
+.link-projeto:hover{
     background-color: rgb(209, 209, 209);
     color:black;
 }
