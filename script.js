@@ -70,13 +70,20 @@ document.addEventListener('DOMContentLoaded', () => {
         s.appendChild(Scard);
     })
 
+    /*{img: "./img/", techs: "", title: "", 
+        desc: ""}*/
+
     const projects = [
-        {img: "./img/lista-tarefas.png", techs: "HTML, CSS, JavaScript", title: "Lista de Tarefas", 
-        desc: "Primeiro e simples projeto de adicionar e excluir tarefas, para iniciar a jornada como programador"},
+        {img: "./img/tela-login-visual.png", techs: "HTML, CSS, JavaScript, UX/UI", title: "Tela de Login de um site de música (Projeto Visual)", 
+        desc: "site simples para iniciar os estudos de Experiência de Usuário (UX/UI), contém modo claro e escuro"},
         {img: "./img/conversor-moedas.png", techs: "HTML, CSS, JavaScript", title: "Conversor de Moedas",
-        desc: "Capaz de converter moeda de qualquer país em tempo real, site feito com consumo de API"},
+        desc: "Site de converter qualquer moeda de vários países, com os dados atualizados em tempo real através de consumo de API"},
         {img: "./img/simulador-login.png", techs: "HTML, CSS, JavaScript", title: "Simulador de Login",
-        desc: "O site simula um login e uma criação de conta, o projeto tem como objetivo lidar com codigos robustos"}
+        desc: "O site simula um login e uma criação de conta. O projeto tem como objetivo lidar com codigos robustos"},
+        {img: "./img/spotify-dashboard.png", techs: "HTML, CSS, JavaScript", title: "Replica da tela inicial do Spotify", 
+        desc: "Esse site imita aparência do app de música SPOTIFY com musicas, artístas e album populares no momento em que o projeto foi feito."},
+        {img: "./img/sim-copa-26.png", techs: "REACT, CSS", title: "Simulador de Copa do Mundo FIFA 2026", 
+        desc: "O usuário escolhe quais seleções que estão na Copa do Mundo passam em cada fase até ser campeão do torneio"}
     ]
 
     const projectsBox = document.querySelector('.projects-box');
