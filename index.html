@@ -13,16 +13,16 @@
     <nav class="nav-bar">
         <ul class="menu">
             <li>
-                <a class="link-nav" href="#Home">Home</a>
+                <a class="link-nav" onclick="ToHome()">Home</a>
             </li>
             <li>
-                <a class="link-nav" href="#Sobre">Sobre</a>
+                <a class="link-nav" onclick="ToAbout()">Sobre</a>
             </li>
             <li>
-                <a class="link-nav" href="Skills">Skills</a>
+                <a class="link-nav" onclick="ToSkills()">Skills</a>
             </li>
             <li>
-                <a class="link-nav" href="Projetos">Projetos</a>
+                <a class="link-nav" onclick="ToProject()">Projetos (<span id="quantity-projects"></span>)</a>
             </li>
         </ul>
     </nav>
@@ -33,6 +33,7 @@
                 <h5 style="margin-bottom: 30px;">olá amigo / amiga visitante!</h5>
                 <h2>Eu sou <strong style="font-size: larger;">Arlley Lopes</strong></h2>
                 <h1>Desenvolvedor Full-Stack</h1>
+                
             </div>
         </div>
         <div class="techs-home">
@@ -50,10 +51,10 @@
     <section class="about">
         <h1 class="title">Sobre mim</h1>
             <div class="about-box">
-                <p>Tenho 19 anos e sou um desenvolvedor especializado na criação de aplicações ponta a ponta. 
-                    Minha pilha tecnológica principal é composta por React no Front-end e Node.js no Back-end. 
-                    Possuo domínio em HTML, CSS, e JavaScript moderno, com sólida experiência em modelagem e otimização de 
-                    bancos de dados SQL. Meu foco é entregar soluções escaláveis e de alta performance.</p>
+                <p>Aos 19 anos, sou Desenvolvedor Fullstack e estudante de ADS e minha motivação é entender como a tecnologia pode otimizar o cotidiano. 
+                    Tenho uma base sólida tanto em linguagens Frot End como HTML, CSS, JavaScript e REACT, quanto no Back End com JAVA, MYSQL e Node.js. Encaro cada desafio de código como uma oportunidade de 
+                    evolução. Procuro um ambiente onde eu possa contribuir com código limpo e legível enquanto absorvo as melhores 
+                    práticas para ser um bom profissional.</p>
             </div>
     </section>
     <section class="skills">
@@ -72,6 +73,6 @@
     </section>
 
     <script src="script.js"></script>
-
+    <script src="data.js"></script>
 </body>
 </html>
