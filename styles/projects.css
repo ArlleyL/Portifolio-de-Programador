@@ -1,0 +1,119 @@
+.projects{
+    margin-top: -90px;
+    padding: 6rem 2rem;
+    height: 120vh;
+}
+.filter-container{
+    border: 3px solid #ffA700;
+    border-image: linear-gradient(to right, #ffa700, #cd06f0) 1;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 50px;
+}
+.filter{
+    display: flex;
+    justify-content:center;
+    align-content: center;
+}
+.topics{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+#tecnology, #stack, #view-project{
+    padding: 10px;
+}
+.filter-btn{
+    padding: 13px;
+    border: none;
+    width: 200px;
+    border-radius: 10px;
+    background: linear-gradient(40deg, #ffa700,#ff00e6);
+    font-weight: bold;
+    color: white;
+    transition: 0.5s;
+}
+.filter-btn:hover{
+    color: #ff00e6;
+    background: white;
+    transition: 0.5s;
+}
+.projects-box{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap:15px;
+}
+.project-card{
+    cursor: pointer;
+    margin: 0 auto;
+    padding:20px;
+    border-radius: 10px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    max-width: 400px;
+}
+.project-card:hover{
+    -webkit-box-shadow: 0px 0px 42px 0px #000000; 
+    box-shadow: 0px 10px 35px 0px #ff00d4;
+    transition: 0.5s;
+}
+.image-project{
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #fff;
+}
+.title-project{
+    padding:10px;
+}
+.p-project{
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+.link-to-project{
+    text-decoration: none;
+    color:white;
+}
+.link-to-project:hover{
+    color: #ffa200;
+}
+.see-project{
+    text-decoration: none;
+    color:white;
+    background: linear-gradient(40deg, #ffa700,#ff00e6);
+    padding:10px;
+    margin: 10px;
+    border-radius: 10px;
+    font-weight: bolder;
+    transition: 0.5s;
+}
+.link-to-project{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: -10px;
+    font-size: smaller;
+}
+.see-project:hover{
+    background:white;
+    color:#ff00e6;
+    transition: 0.5s;
+}
+
+@media(max-width: 500px){
+    .projects{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .filter{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

@@ -1,3 +1,4 @@
+
 function ToHome(){
     document.querySelector(".home").scrollIntoView({
         behavior: "smooth"
@@ -18,3 +19,7 @@ function ToProject(){
         behavior: "smooth"
     });
 }
+
+const tecnology = document.getElementById("tecnology");
+const stack = document.getElementById("stack");
+

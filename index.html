@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portiflio Pessoal</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
-    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portiflio Pessoal de Programador</title>
+    <link rel="stylesheet" href="./styles/globalStyles.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <link rel="stylesheet" href="styles/skills.css">
 </head>
 <body>
     <nav class="nav-bar">
@@ -22,7 +22,7 @@
                 <a class="link-nav" onclick="ToSkills()">Skills</a>
             </li>
             <li>
-                <a class="link-nav" onclick="ToProject()">Projetos (<span id="quantity-projects"></span>)</a>
+                <a class="link-nav" onclick="ToProject()">Projetos</a>
             </li>
         </ul>
     </nav>
@@ -30,7 +30,7 @@
     <main class="home">
         <div class="presentation">
             <div>
-                <h5 style="margin-bottom: 30px;">olá amigo / amiga visitante!</h5>
+                <h5 style="margin-bottom: 30px;">olá amigo / amiga visitante!👋</h5>
                 <h2>Eu sou <strong style="font-size: larger;">Arlley Lopes</strong></h2>
                 <h1>Desenvolvedor Full-Stack</h1>
                 
@@ -38,13 +38,14 @@
         </div>
         <div class="techs-home">
             <div class="icons-techs-home">
-                <i id="icon-logo" class="fa-brands fa-html5"></i>
-                <i id="icon-logo" class="fa-brands fa-css3"></i>
-                <i id="icon-logo" class="fa-brands fa-js"></i>
-                <i id="icon-logo" class="fa-brands fa-react"></i>
-                <i id="icon-logo" class="fa-brands fa-node"></i>
-                <i id="icon-logo" class="fa-solid fa-database"></i>
-                <i id="icon-logo" class="fa-brands fa-java"></i>
+                <img src="img/icon-logo/html.png" alt="" class="icon-logo">
+                <img src="img/icon-logo/css.png" alt="" class="icon-logo">
+                <img src="img/icon-logo/javascript.png" alt="" class="icon-logo">
+                <img src="img/icon-logo/react.png" alt="" class="icon-logo">
+                <img src="img/icon-logo/node-js.png" alt="" class="icon-logo">
+                <img src="img/icon-logo/java.png" alt="" class="icon-logo">
+                <img src="img/icon-logo/spring-boot.png" alt="" class="icon-logo">
+                <img src="img/icon-logo/mysql.png" alt="" class="icon-logo">
             </div>
         </div>
     </main>
@@ -59,20 +60,63 @@
     </section>
     <section class="skills">
         <div class="hard-skills">
+            
             <h1 class="title">Hard Skills</h1>
             <p class="desc-skills">habilidades e conhecimentos</p>
             <div class="h"></div>
+        </div>
+
         <div class="soft-skills">
             <h1 class="title">Soft Skills</h1>
             <p class="desc-skills">comportamento e interação social</p>
             <div class="s"></div>
+        </div>
     </section>
     <section class="projects">
-        <h1 class="title">Projetos</h1>
+        <h1 class="title">Projetos (<span id="quantity-projects"></span>)</h1>
+
+       <div class="filter-container">
+        <h3 style="margin: 10px;">Filtrar projetos por</h3>
+        <div class="filter">
+            <div class="topics">
+                <label for="stack">Stack:</label>
+                <select name="stack" id="stack">
+                    <option value="ALL" select>TODOS</option>
+                    <option value="FRONTEND">FRONTEND</option>
+                    <option value="BACKEND">BACKEND</option>
+                    <option value="FULLSTACK">FULLSTACK</option>
+                </select>
+            </div>
+            <div class="topics">
+                <label for="tecnology">Tecnologias:</label>
+                <select name="tecnology" id="tecnology">
+                    <option value="ALL" select>TODOS</option>
+                    <option value="HTML">HTML & CSS</option>
+                    <option value="JS">JAVASCRIPT</option>
+                    <option value="REACT">REACT</option>
+                    <option value="MYSQL">MYSQL</option>
+                    <option value="JAVA">JAVA</option>
+                    <option value="SPRING BOOT">SPRING BOOT</option>
+                    <option value="NODE">NODE JS</option>
+                </select>
+            </div>
+             <div class="topics">
+                <label for="view-project">Visualizar Projeto:</label>
+                <select name="view-project" id="view-project">
+                    <option value="ALL" select>Deploy ou Github</option>
+                    <option value="DEPLOY+GITHUB">Deploy + Github</option>
+                    <option value="DEPLOY">Apenas Deploy</option>
+                    <option value="GITHUB">Apenas Github</option>
+                </select>
+            </div>
+        </div>
+        <button class="filter-btn" id="filter-btn">Filtrar</button>
+       </div>
+
         <div class="projects-box"></div>
     </section>
 
-    <script src="script.js"></script>
-    <script src="data.js"></script>
+    <script src="scripts/script.js"></script>
+    <script src="scripts/data.js"></script>
 </body>
 </html>
