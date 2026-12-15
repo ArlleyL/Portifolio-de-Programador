@@ -74,4 +74,4 @@ Além disso, o desenvolvimento serviu como oportunidade para praticar lógica de
 
 ## 📄 Licença
 
-Este projeto está licenciado sob a licença [MIT](<LICENSE>).
+Este projeto está licenciado sob a licença <a href="https://github.com/ArlleyL/Portifolio-de-Programador?tab=MIT-1-ov-file">MIT</a>
